@@ -1,0 +1,7 @@
+C:\Users\nagym\source\repos\Futas\Futas\bin\Debug\Futas.exe.config
+C:\Users\nagym\source\repos\Futas\Futas\bin\Debug\Futas.exe
+C:\Users\nagym\source\repos\Futas\Futas\bin\Debug\Futas.pdb
+C:\Users\nagym\source\repos\Futas\Futas\obj\Debug\Futas.csproj.AssemblyReference.cache
+C:\Users\nagym\source\repos\Futas\Futas\obj\Debug\Futas.csproj.CoreCompileInputs.cache
+C:\Users\nagym\source\repos\Futas\Futas\obj\Debug\Futas.exe
+C:\Users\nagym\source\repos\Futas\Futas\obj\Debug\Futas.pdb
